@@ -1,0 +1,56 @@
+CVD_Profile,Codec,Compressed_Bytes,Raw_Bytes,BPP,Compression_Ratio,Saving_vs_Std_JPEG_Pct,RGB_PSNR_dB,CVD_PSNR_dB,Encode_Time_ms
+Normal,Standard JPEG (Huffman),7690,196608,0.9387,25.567,0.0,30.53,30.53,5.93
+Normal,1. Statisk AC (Order-0),7993,196608,0.9757,24.598,-3.94,30.53,30.53,40.94
+Normal,2. Adaptiv AC (Order-0),7394,196608,0.9026,26.59,3.85,30.53,30.53,60.79
+Normal,3. Kontekst-AC (Order-1),6499,196608,0.7933,30.252,15.49,30.53,30.53,46.99
+Normal,4. JPEG QM-Coder,7512,196608,0.917,26.173,2.31,30.53,30.53,43.75
+Normal,5. JPEG2000 MQ-Coder,7138,196608,0.8713,27.544,7.18,30.53,30.53,43.78
+Normal,6. CABAC (H.264/HEVC),7015,196608,0.8563,28.027,8.78,30.53,30.53,51.56
+Normal,7. Range Coder (Subbotin),7398,196608,0.9031,26.576,3.8,30.53,30.53,13.08
+Normal,8. rANS (12-bit ANS),7531,196608,0.9193,26.106,2.07,30.53,30.53,6.6
+Normal,9. Bit-Plane BAC (EZW),9021,196608,1.1012,21.794,-17.31,30.53,30.53,327.88
+Normal,10. CVD-MAC (CVD-Tilpasset),5757,196608,0.7028,34.151,25.14,30.53,30.53,41.0
+Protanopi (Rød-blind),Standard JPEG (Huffman),7225,196608,0.882,27.212,6.05,24.68,31.03,5.37
+Protanopi (Rød-blind),1. Statisk AC (Order-0),7651,196608,0.934,25.697,0.51,24.68,31.03,37.64
+Protanopi (Rød-blind),2. Adaptiv AC (Order-0),7018,196608,0.8567,28.015,8.74,24.68,31.03,56.03
+Protanopi (Rød-blind),3. Kontekst-AC (Order-1),6247,196608,0.7626,31.472,18.76,24.68,31.03,43.65
+Protanopi (Rød-blind),4. JPEG QM-Coder,7352,196608,0.8975,26.742,4.4,24.68,31.03,43.05
+Protanopi (Rød-blind),5. JPEG2000 MQ-Coder,6882,196608,0.8401,28.568,10.51,24.68,31.03,42.28
+Protanopi (Rød-blind),6. CABAC (H.264/HEVC),6770,196608,0.8264,29.041,11.96,24.68,31.03,49.8
+Protanopi (Rød-blind),7. Range Coder (Subbotin),7021,196608,0.8571,28.003,8.7,24.68,31.03,11.77
+Protanopi (Rød-blind),8. rANS (12-bit ANS),7134,196608,0.8708,27.559,7.23,24.68,31.03,4.75
+Protanopi (Rød-blind),9. Bit-Plane BAC (EZW),8460,196608,1.0327,23.24,-10.01,24.68,31.03,305.43
+Protanopi (Rød-blind),10. CVD-MAC (CVD-Tilpasset),5506,196608,0.6721,35.708,28.4,24.68,31.03,38.05
+Deuteranopi (Grønn-blind),Standard JPEG (Huffman),5512,196608,0.6729,35.669,28.32,25.68,30.71,3.79
+Deuteranopi (Grønn-blind),1. Statisk AC (Order-0),5690,196608,0.6946,34.553,26.01,25.68,30.71,28.29
+Deuteranopi (Grønn-blind),2. Adaptiv AC (Order-0),5317,196608,0.649,36.977,30.86,25.68,30.71,43.03
+Deuteranopi (Grønn-blind),3. Kontekst-AC (Order-1),4584,196608,0.5596,42.89,40.39,25.68,30.71,32.48
+Deuteranopi (Grønn-blind),4. JPEG QM-Coder,5454,196608,0.6658,36.048,29.08,25.68,30.71,30.75
+Deuteranopi (Grønn-blind),5. JPEG2000 MQ-Coder,5110,196608,0.6238,38.475,33.55,25.68,30.71,31.81
+Deuteranopi (Grønn-blind),6. CABAC (H.264/HEVC),5046,196608,0.616,38.963,34.38,25.68,30.71,37.79
+Deuteranopi (Grønn-blind),7. Range Coder (Subbotin),5320,196608,0.6494,36.956,30.82,25.68,30.71,9.71
+Deuteranopi (Grønn-blind),8. rANS (12-bit ANS),5419,196608,0.6615,36.281,29.53,25.68,30.71,3.82
+Deuteranopi (Grønn-blind),9. Bit-Plane BAC (EZW),6690,196608,0.8167,29.388,13.0,25.68,30.71,244.24
+Deuteranopi (Grønn-blind),10. CVD-MAC (CVD-Tilpasset),3997,196608,0.4879,49.189,48.02,25.68,30.71,28.44
+Tritanopi (Blå-gul-blind),Standard JPEG (Huffman),6960,196608,0.8496,28.248,9.49,26.35,28.96,5.23
+Tritanopi (Blå-gul-blind),1. Statisk AC (Order-0),7318,196608,0.8933,26.866,4.84,26.35,28.96,36.34
+Tritanopi (Blå-gul-blind),2. Adaptiv AC (Order-0),6713,196608,0.8195,29.288,12.7,26.35,28.96,54.05
+Tritanopi (Blå-gul-blind),3. Kontekst-AC (Order-1),5939,196608,0.725,33.105,22.77,26.35,28.96,42.12
+Tritanopi (Blå-gul-blind),4. JPEG QM-Coder,6859,196608,0.8373,28.664,10.81,26.35,28.96,38.27
+Tritanopi (Blå-gul-blind),5. JPEG2000 MQ-Coder,6454,196608,0.7878,30.463,16.07,26.35,28.96,39.64
+Tritanopi (Blå-gul-blind),6. CABAC (H.264/HEVC),6348,196608,0.7749,30.972,17.45,26.35,28.96,46.26
+Tritanopi (Blå-gul-blind),7. Range Coder (Subbotin),6717,196608,0.8199,29.27,12.65,26.35,28.96,11.28
+Tritanopi (Blå-gul-blind),8. rANS (12-bit ANS),6819,196608,0.8324,28.832,11.33,26.35,28.96,4.6
+Tritanopi (Blå-gul-blind),9. Bit-Plane BAC (EZW),8131,196608,0.9926,24.18,-5.73,26.35,28.96,291.42
+Tritanopi (Blå-gul-blind),10. CVD-MAC (CVD-Tilpasset),5259,196608,0.642,37.385,31.61,26.35,28.96,36.83
+Akromatopsi (Total),Standard JPEG (Huffman),5547,196608,0.6771,35.444,27.87,14.17,29.88,4.02
+Akromatopsi (Total),1. Statisk AC (Order-0),5822,196608,0.7107,33.77,24.29,14.17,29.88,28.3
+Akromatopsi (Total),2. Adaptiv AC (Order-0),5334,196608,0.6511,36.859,30.64,14.17,29.88,41.58
+Akromatopsi (Total),3. Kontekst-AC (Order-1),4736,196608,0.5781,41.514,38.41,14.17,29.88,32.35
+Akromatopsi (Total),4. JPEG QM-Coder,5597,196608,0.6832,35.127,27.22,14.17,29.88,31.0
+Akromatopsi (Total),5. JPEG2000 MQ-Coder,5228,196608,0.6382,37.607,32.02,14.17,29.88,31.43
+Akromatopsi (Total),6. CABAC (H.264/HEVC),5142,196608,0.6277,38.236,33.13,14.17,29.88,37.07
+Akromatopsi (Total),7. Range Coder (Subbotin),5337,196608,0.6515,36.839,30.6,14.17,29.88,8.81
+Akromatopsi (Total),8. rANS (12-bit ANS),5392,196608,0.6582,36.463,29.88,14.17,29.88,3.54
+Akromatopsi (Total),9. Bit-Plane BAC (EZW),6400,196608,0.7812,30.72,16.78,14.17,29.88,227.18
+Akromatopsi (Total),10. CVD-MAC (CVD-Tilpasset),4153,196608,0.507,47.341,45.99,14.17,29.88,28.31
