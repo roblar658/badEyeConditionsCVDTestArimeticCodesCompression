@@ -2,6 +2,38 @@
 
 Modulært Python 3-prosjekt med brukervennlig Tkinter GUI og CLI-benchmark som tilpasser JPEG-konvertering (fargerom, subsampling og kvantisering) samt entropikoding til ulike typer fargeblindhet (CVD), og sammenligner **10 ulike aritmetiske kodere** mot standard JPEG (Huffman).
 
+## Artikkel
+
+📄 **[Perceptually Adapted JPEG Compression and Arithmetic Entropy Coding for Color Vision Deficiency](docs/CVD_JPEG_Arithmetic_Coding_Paper.pdf)** (PDF)
+
+Artikkelen beskriver det medisinske og informasjonsteoretiske grunnlaget for pipelinen: opsin-genetikk og motfargeteori, reversibel CVD-tilpasset YCbCr-transform, rate–distortion-basert asymmetrisk kvantisering (reverse water-filling) og kryssentropi-straffen som gjør aritmetisk koding overlegen Huffman ved ekstrem koeffisient-sparsitet.
+
+### Pipeline-arkitektur
+
+![Fig. 1 – Arkitektur for CVD-tilpasset JPEG-pipeline](docs/figurer/fig1_pipeline_arkitektur.png)
+
+*Fig. 1. Den CVD-tilpassede JPEG-pipelinen og rammeverket for perseptuell evaluering. CVD-profilkontrolleren setter luminansvekter (kR, kG, kB), asymmetrisk subsampling, kvantiseringsskalaer og sparsitets-priorer for hver av de 5 synsprofilene.*
+
+### Bitrate-besparelse per koder
+
+![Fig. 2 – Gjennomsnittlig bitrate-besparelse](docs/figurer/fig2_bitrate_besparelse.png)
+
+*Fig. 2. Gjennomsnittlig bitrate-besparelse (%) over de fire CVD-profilene relativt til standard Huffman-JPEG (normalsyn) ved Q = 75, for kalibreringsbildet og papegøyefotoet. Røde søyler betyr negativ besparelse (økt bitrate).*
+
+### Perseptuell kvalitet
+
+![Fig. 3 – RGB-PSNR vs. CVD-perseptuell PSNR](docs/figurer/fig3_perseptuell_psnr.png)
+
+*Fig. 3. Standard RGB-PSNR faller kraftig fordi krominans langs usynlige motfargeakser forkastes, men CVD-perseptuell PSNR holder seg stabil på 29–32 dB for alle profiler.*
+
+### Resultattabeller (Q = 75)
+
+![Tabell I – Kalibreringsbilde](docs/figurer/tabell1_kalibrering.png)
+
+![Tabell II – Papegøyefoto](docs/figurer/tabell2_papegoye.png)
+
+**Hovedfunn:** CVD-MAC (#10) gir **0,577 BPP (+38,5 %)** på kalibreringsbildet (opptil +48,0 % ved deuteranopi) og **1,595 BPP (+23,7 %)** på papegøyefotoet. Kontekst-AC av orden 1 (#3) er nest best, mens statisk AC (#1) taper mot Huffman på naturlige foto på grunn av modell-mismatch.
+
 ## Prosjektstruktur
 
 ```text
@@ -10,6 +42,9 @@ cvd_jpeg_pipeline/
 ├── pyproject.toml                       # Prosjektmetadata
 ├── requirements.txt                     # Python-avhengigheter
 ├── README.md                            # Dokumentasjon
+├── docs/
+│   ├── CVD_JPEG_Arithmetic_Coding_Paper.pdf  # Artikkel (metode og resultater)
+│   └── figurer/                         # Figurer og tabeller hentet fra artikkelen
 ├── assets/
 │   └── bilder/                          # 4 AI-genererte bilder + 4 syntetiske testbilder
 │       ├── ai_01_papegoye_regnskog.jpg
