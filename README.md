@@ -2,6 +2,13 @@
 
 Modulært Python 3-prosjekt med brukervennlig Tkinter GUI og CLI-benchmark som tilpasser JPEG-konvertering (fargerom, subsampling og kvantisering) samt entropikoding til ulike typer fargeblindhet (CVD), og sammenligner **10 ulike aritmetiske kodere** mot standard JPEG (Huffman).
 
+## Bilder
+
+<img width="959" height="563" alt="image" src="https://github.com/user-attachments/assets/757cf2c8-0420-4d5c-b9b8-7c92b1ab4b75" />
+<img width="947" height="522" alt="image" src="https://github.com/user-attachments/assets/6b9f005f-1faa-4ade-8064-7d7ffe2a1060" />
+<img width="959" height="551" alt="image" src="https://github.com/user-attachments/assets/9afee646-c9e2-4192-9728-4fb80ff7bbea" />
+<img width="959" height="563" alt="image" src="https://github.com/user-attachments/assets/d526f207-4984-4d26-b1f5-a809f1a3496b" />
+
 ## Artikkel
 
 📄 **[Perceptually Adapted JPEG Compression and Arithmetic Entropy Coding for Color Vision Deficiency](docs/CVD_JPEG_Arithmetic_Coding_Paper.pdf)** (PDF)
